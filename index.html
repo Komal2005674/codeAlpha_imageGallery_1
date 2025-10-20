@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Image Gallery | CodeAlpha</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>My Image Gallery</h1>
+
+  <!-- ✅ gallery should have images directly inside -->
+  <div class="gallery">
+    <img src="https://picsum.photos/id/1011/400/300" alt="Gallery Image 1">
+    <img src="https://picsum.photos/id/1012/400/300" alt="Gallery Image 2">
+    <img src="https://picsum.photos/id/1015/400/300" alt="Gallery Image 3">
+    <img src="https://picsum.photos/id/1016/400/300" alt="Gallery Image 4">
+  </div>
+
+  <!-- ✅ Lightbox popup -->
+  <div class="lightbox" id="lightbox">
+    <span class="close" onclick="closeLightbox()">&times;</span>
+    <img class="lightbox-img" id="lightbox-img">
+    <button class="prev" onclick="changeImage(-1)">&#10094;</button>
+    <button class="next" onclick="changeImage(1)">&#10095;</button>
+  </div>
+
+  <!-- ✅ Script should load at the very end -->
+  <script src="script.js" defer></script>
+</body>
+</html>
